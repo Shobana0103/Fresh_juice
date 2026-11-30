@@ -1,0 +1,9 @@
+{
+  "users": [
+    {
+      "name": "FreshSip Demo User",
+      "email": "demo@freshsip.com",
+      "password": "juice123"
+    }
+  ]
+}
